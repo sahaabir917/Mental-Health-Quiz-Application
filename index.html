@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindCare Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="MindCare Quiz home">
+      <span class="brand-mark" aria-hidden="true">MC</span>
+      <span>MindCare Quiz</span>
+    </a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#lessons">Lessons</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#tips">Tips</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Mental Health Awareness</p>
+        <h1>Explore mental health awareness through rich lessons and a random friendly quiz.</h1>
+        <p class="hero-text">
+          Read detailed topic cards about stress, anxiety, mood, sleep, support, self-talk, and digital balance. Then answer 10 random scenario questions from a larger question bank.
+        </p>
+        <div class="hero-actions">
+          <button class="primary-button" id="startQuizBtn" type="button">Start Learning</button>
+          <a class="secondary-link" href="#lessons">Preview lessons</a>
+        </div>
+        <p class="safety-note">
+          This website is for education and awareness only. It does not provide medical diagnosis.
+        </p>
+      </div>
+
+      <div class="hero-visual" aria-label="Decorative wellness dashboard preview">
+        <div class="calm-orbit">
+          <div class="breath-circle">
+            <span>Breathe</span>
+          </div>
+        </div>
+        <div class="mini-panel mood-panel">
+          <span class="panel-label">Mood check</span>
+          <strong>Pause. Name it. Choose support.</strong>
+        </div>
+        <div class="mini-panel support-panel">
+          <span class="panel-label">Progress</span>
+          <div class="tiny-progress"><span></span></div>
+          <strong>30-question bank</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesson-overview" id="lessons">
+      <div class="section-heading">
+        <p class="eyebrow">Lesson Plan</p>
+        <h2>Detailed mental health awareness cards before the quiz</h2>
+      </div>
+      <div class="lesson-grid" id="lessonGrid" aria-label="Mental health lessons"></div>
+    </section>
+
+    <section class="quiz-shell" id="quiz" aria-live="polite">
+      <div class="quiz-topline">
+        <div>
+          <p class="eyebrow" id="lessonCount">Random Question 1 of 10</p>
+          <h2 id="lessonTitle">Mental Health Awareness</h2>
+        </div>
+        <div class="score-pill" id="scorePill">Score: 0</div>
+      </div>
+
+      <div class="progress-track" aria-label="Quiz progress">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+
+      <article class="lesson-card">
+        <div class="lesson-icon" id="lessonIcon" aria-hidden="true">01</div>
+        <div>
+          <h3>Quick Lesson</h3>
+          <p class="lesson-helper">This learning card supports the random question below.</p>
+          <p id="lessonText"></p>
+        </div>
+      </article>
+
+      <div class="scenario-box">
+        <h3>Scenario</h3>
+        <p id="scenarioText"></p>
+      </div>
+
+      <div class="question-block">
+        <h3 id="questionText"></h3>
+        <div class="answer-grid" id="answerGrid"></div>
+      </div>
+
+      <div class="feedback-box hidden" id="feedbackBox">
+        <div class="feedback-heading" id="feedbackHeading"></div>
+        <p id="feedbackText"></p>
+      </div>
+
+      <div class="quiz-actions">
+        <button class="secondary-button" id="restartBtn" type="button">Restart</button>
+        <button class="primary-button" id="nextBtn" type="button" disabled>Next Lesson</button>
+      </div>
+    </section>
+
+    <section class="results-section hidden" id="results">
+      <div class="result-badge" id="resultBadge">Wellness Learner</div>
+      <h2 id="resultTitle">You completed the MindCare Quiz</h2>
+      <p id="resultMessage"></p>
+      <div class="result-score" id="resultScore"></div>
+      <button class="primary-button" id="playAgainBtn" type="button">Play Again</button>
+    </section>
+
+    <section class="tips-section" id="tips">
+      <div class="section-heading">
+        <p class="eyebrow">Helpful Reminders</p>
+        <h2>Small actions can support mental well-being</h2>
+      </div>
+      <div class="tips-grid">
+        <div class="tip-card">
+          <span class="tip-icon" aria-hidden="true">1</span>
+          <h3>Take a Pause</h3>
+          <p>Slow breathing, stretching, or a short walk can help the body settle during stressful moments.</p>
+        </div>
+        <div class="tip-card">
+          <span class="tip-icon" aria-hidden="true">2</span>
+          <h3>Talk to Someone</h3>
+          <p>A trusted friend, family member, teacher, counselor, or doctor can help when feelings become heavy.</p>
+        </div>
+        <div class="tip-card">
+          <span class="tip-icon" aria-hidden="true">3</span>
+          <h3>Protect Rest</h3>
+          <p>Regular sleep, meals, hydration, and breaks make it easier to manage mood and attention.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>MindCare Quiz is an educational project. If you feel unsafe or in crisis, contact local emergency services or a trusted professional immediately.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
